@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="bgM60" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#110906"/><stop offset="50%" stop-color="#22120b"/><stop offset="100%" stop-color="#0b0d16"/></linearGradient>
+    <radialGradient id="gM60" cx="62%" cy="48%" r="52%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.30"/><stop offset="100%" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <linearGradient id="mah60" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#9a3412"/><stop offset="55%" stop-color="#5c1a08"/><stop offset="100%" stop-color="#2a0b04"/></linearGradient>
+    <filter id="bM60" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bgM60)"/>
+  <rect width="1920" height="1080" fill="url(#gM60)"/>
+  <!-- Pendulum Tempo Motion Arcs -->
+  <path d="M 960 330 A 380 380 0 0 1 1480 330" fill="none" stroke="#fde68a" stroke-opacity="0.35" stroke-dasharray="10 12" stroke-width="3"/>
+  <path d="M 900 285 A 450 450 0 0 1 1540 285" fill="none" stroke="#fbbf24" stroke-opacity="0.18" stroke-width="2"/>
+  <!-- Classic Pyramidal Wood Metronome -->
+  <g transform="translate(1220, 565)">
+    <polygon points="-145,270 145,270 68,-260 -68,-260" fill="url(#mah60)" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="4"/>
+    <polygon points="-78,195 78,195 36,-205 -36,-205" fill="#181210" stroke="#d97706" stroke-width="2"/>
+    <rect x="-158" y="258" width="316" height="28" rx="6" fill="#451a03" stroke="#fbbf24" stroke-width="2"/>
+    <!-- Ghost motion pendulum trails -->
+    <line x1="0" y1="185" x2="-155" y2="-235" stroke="#fde68a" stroke-opacity="0.24" stroke-width="5" stroke-linecap="round"/>
+    <line x1="0" y1="185" x2="0" y2="-255" stroke="#fde68a" stroke-opacity="0.16" stroke-width="4" stroke-linecap="round"/>
+    <!-- Active Brass Pendulum Rod & Weight -->
+    <line x1="0" y1="185" x2="155" y2="-235" stroke="#fef08a" stroke-width="8" stroke-linecap="round"/>
+    <polygon points="88,-90 132,-74 114,-24 70,-40" fill="#f59e0b" stroke="#fef9c3" stroke-width="2.5"/>
+    <circle cx="155" cy="-235" r="14" fill="#fef08a" filter="url(#bM60)"/>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="bgM55" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#14090d"/><stop offset="50%" stop-color="#221018"/><stop offset="100%" stop-color="#0d111d"/></linearGradient>
+    <radialGradient id="gM55" cx="62%" cy="50%" r="52%"><stop offset="0%" stop-color="#f97316" stop-opacity="0.32"/><stop offset="100%" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <linearGradient id="disc55" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#27272a"/><stop offset="48%" stop-color="#09090b"/><stop offset="52%" stop-color="#3f3f46"/><stop offset="100%" stop-color="#09090b"/></linearGradient>
+    <filter id="bM55" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bgM55)"/>
+  <rect width="1920" height="1080" fill="url(#gM55)"/>
+  <!-- Sleeve & Vinyl Record -->
+  <g>
+    <rect x="650" y="190" width="540" height="700" rx="14" fill="#18181b" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="3"/>
+    <rect x="695" y="235" width="450" height="450" rx="8" fill="#7c2d12" opacity="0.45"/>
+    <circle cx="920" cy="460" r="145" fill="#fbbf24" opacity="0.22"/>
+    <circle cx="1220" cy="540" r="378" fill="#000" opacity="0.45" filter="url(#bM55)"/>
+    <circle cx="1220" cy="540" r="370" fill="url(#disc55)" stroke="#52525b" stroke-width="3"/>
+    <circle cx="1220" cy="540" r="138" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="150" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="162" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="174" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="186" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="198" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="210" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="222" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="234" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="246" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="258" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="270" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="282" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="294" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="306" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="318" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="330" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="342" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="354" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle cx="1220" cy="540" r="122" fill="#ea580c" stroke="#fde68a" stroke-width="4"/>
+    <circle cx="1220" cy="540" r="96" fill="none" stroke="#fef3c7" stroke-opacity="0.45" stroke-width="2"/>
+    <circle cx="1220" cy="540" r="20" fill="#09090b" stroke="#e2e8f0" stroke-width="3"/>
+    <!-- Tonearm -->
+    <circle cx="1640" cy="240" r="46" fill="#334155" stroke="#cbd5e1" stroke-width="4"/>
+    <path d="M 1640 240 L 1595 570 L 1510 660" fill="none" stroke="#e2e8f0" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1484" y="642" width="46" height="24" rx="4" transform="rotate(-44 1507 654)" fill="#f59e0b"/>
+  </g>
+</svg>

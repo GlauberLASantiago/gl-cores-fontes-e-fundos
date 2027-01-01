@@ -1,7 +1,7 @@
 # Gl Cores Fontes e Fundos - Fundos, Paletas, Tipografia & Layouts Web
 
 Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essencial para criação de interfaces, apresentações e *vibe coding***:
-1. **🖼️ Galeria de Fundos Visuais em Alta Resolução** (`index.html` — 1.250 fundos em 25 categorias: JPG, PNG e SVG)
+1. **🖼️ Galeria de Fundos Visuais em Alta Resolução** (`index.html` — 1.310 fundos em 25 categorias: JPG, PNG e SVG)
 2. **🎨 Gerador de Paletas de Cores** (`paletas.html` — 52 paletas selecionadas com cópia em 1 clique)
 3. **🔤 Catálogo de Tipografia & Pares do Google Fonts** (`fontes.html` — 40 pares com demonstrações visuais reais de títulos, subtítulos e textos)
 4. **📐 Catálogo de Layouts Web Completos** (`layouts.html` — 14 estruturas completas com mini-preview vivo, simulador interativo, prompt IA e Construtor Combinado)
@@ -42,7 +42,7 @@ Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essenci
 - Cópia instantânea dos códigos hexadecimais com 1 clique (com suporte para `navigator.clipboard` e *fallback*).
 - Navegação integrada e fluida com a galeria de fundos.
 
-### 4. 🖼️ Catálogo Multicategorias de Fundos (`index.html` — 1.250 Fundos em Alta Resolução em 25 Categorias: 647 PNGs, 316 SVGs e 287 JPGs):
+### 4. 🖼️ Catálogo Multicategorias de Fundos (`index.html` — 1.310 Fundos em Alta Resolução em 25 Categorias: 647 PNGs, 354 SVGs e 309 JPGs):
 - 🎨 **Abstrato (136 fundos):** Prismas de refração, cristais de bismuto, opala de fogo, malaquita, geodos de ametista, bolhas de sabão, ferrofluidos, veios de mármore dourado, esculturas de vidro soprado, tinta em água, padrões de gelo e resina, além de malhas e vetores 3D.
 - 🏛️ **Arquitetura & Interiores (50 fundos):** Museus minimalistas e curvas do Guggenheim, fachadas brutalistas de concreto, galerias de arte iluminadas, bibliotecas modernas em madeira, catedrais góticas com vitrais, lofts industriais, pavilhões japoneses, escadarias helicoidais e pontes estaiadas.
 - 🌌 **Espaço & Astronomia (50 fundos):** Nebulosa de Órion, Pilares da Criação, Nebulosa Cabeça de Cavalo, Galáxias de Andrômeda e Sombrero, Via Láctea no deserto, anéis de Saturno, crateras da Lua, Estação Espacial Internacional, eclipses solares, Marte e lançamentos de foguetes.
@@ -50,9 +50,9 @@ Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essenci
 - 🏆 **Esportes & Movimento (50 fundos):** Atletismo em pista, natação olímpica, surf em ondas tubulares, ciclismo de montanha, estádios iluminados, basquete urbano ao pôr do sol, escalada em rocha, ginástica artística, esqui alpino, vela oceânica, artes marciais, tênis no saibro, skate, remo e yoga.
 - 🧬 **Ciência & Biotecnologia (50 fundos):** Dupla hélice de DNA, microscopia de células fluorescentes, neurônios e sinapses, laboratórios de biotecnologia, cristais sob luz polarizada, placas de Petri, estruturas moleculares, pipetas de precisão, glóbulos vermelhos, aceleradores de partículas e óptica a laser.
 - 🎬 **Cinema & Audiovisual (50 fundos):** Câmeras de cinema no set, claquetes de filmagem, salas de cinema clássicas e teatros de ópera, lentes anamórficas, projetores 35mm, rolos de película, palcos com cortinas de veludo, iluminação de estúdio, cadeira de diretor, ilhas de edição e estética film noir.
-- 💃 **Dança (85 fundos):** Bailarinas clássicas na ponta, Lago dos Cisnes, Bharatanatyam indiano, acrobacia aérea em tecido, casais de tango argentino, b-boys de breakdance, dançarinas de flamenco, salsa latina, dança contemporânea, hip hop, valsa de salão, frevo e capoeira.
+- 💃 **Dança (125 fundos):** Bailarinas clássicas na ponta, Lago dos Cisnes, Bharatanatyam indiano, acrobacia aérea em tecido, casais de tango argentino, b-boys de breakdance, dançarinas de flamenco, salsa latina, dança contemporânea, hip hop, valsa de salão, frevo e capoeira.
 - 🎓 **Educação (85 fundos):** Bibliotecas históricas, anfiteatros universitários, globos terrestres antigos, planetários, oficinas maker, estudantes no campus, laboratórios de química, microscópios, formaturas, observatórios, salas de aula modernas e robótica educacional.
-- 🎵 **Música (95 fundos):** Pianos de cauda sob holofote, violoncelos, harpas sinfônicas, sintetizadores modulares, guitarras elétricas, violinos clássicos, baterias acústicas, saxofone no jazz, cantores com microfone vintage, mesas de som de estúdio, orquestras e DJs.
+- 🎵 **Música (115 fundos):** Pianos de cauda sob holofote, violoncelos, harpas sinfônicas, sintetizadores modulares, guitarras elétricas, violinos clássicos, baterias acústicas, saxofone no jazz, cantores com microfone vintage, mesas de som de estúdio, orquestras e DJs.
 - 🌿 **Natureza (85 fundos):** Florestas de bambu em Kyoto, cânions de arenito, lagos glaciais turquesa, cavernas de gelo azul, leões na savana, tigres de bengala, lobos na neve, águias em voo, baleias jubarte, recifes de corais, auroras boreais e montanhas alpinas.
 - ⚡ **Tecnologia (85 fundos):** Robôs humanoides, feixes de fibra óptica, supercomputadores HPC, usinas solares, braços robóticos industriais, servidores de data center, microprocessadores de silício, lançamentos espaciais, drones, realidade virtual e computadores quânticos.
 - 📸 **Fotografia & Técnicas Visuais (65 fundos):** Longa exposição de trilhas de estrelas, hora azul urbana, reflexos em poças d'água, contraluz e neblina matinal, interiores modernos, paisagens abertas, bokeh noturno, retratos P&B e dramáticos, macro e olho de peixe.
@@ -81,7 +81,7 @@ Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essenci
 
 ```text
 fundos/
-├── index.html         # Galeria de 1.250 Fundos Visuais (HTML5, CSS3 Glassmorphism, JS)
+├── index.html         # Galeria de 1.310 Fundos Visuais (HTML5, CSS3 Glassmorphism, JS)
 ├── paletas.html       # Gerador de 52 Paletas de Cores (TailwindCSS, JS)
 ├── fontes.html        # Catálogo de 40 Pares Tipográficos Google Fonts (TailwindCSS, JS)
 ├── layouts.html       # Catálogo de 14 Layouts Web Completos + Construtor Combinado

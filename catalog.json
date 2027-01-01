@@ -2231,7 +2231,7 @@
   "danca": {
     "name": "Dança",
     "icon": "💃",
-    "count": 85,
+    "count": 125,
     "images": [
       {
         "name": "01_realista_bailarina_classica_ponta.png",
@@ -2657,6 +2657,206 @@
         "name": "48_realista_silhueta_salto_danca_minimalista.jpg",
         "ext": "JPG",
         "path": "danca/48_realista_silhueta_salto_danca_minimalista.jpg"
+      },
+      {
+        "name": "49_realista_bailarina_classica_estudio_movimento.jpg",
+        "ext": "JPG",
+        "path": "danca/49_realista_bailarina_classica_estudio_movimento.jpg"
+      },
+      {
+        "name": "50_realista_danca_contemporanea_expressao_palco.jpg",
+        "ext": "JPG",
+        "path": "danca/50_realista_danca_contemporanea_expressao_palco.jpg"
+      },
+      {
+        "name": "51_realista_dancarino_salto_movimento_dinamico.jpg",
+        "ext": "JPG",
+        "path": "danca/51_realista_dancarino_salto_movimento_dinamico.jpg"
+      },
+      {
+        "name": "52_realista_danca_urbana_hip_hop_movimento.jpg",
+        "ext": "JPG",
+        "path": "danca/52_realista_danca_urbana_hip_hop_movimento.jpg"
+      },
+      {
+        "name": "53_realista_ballet_ensaio_luz_natural_estudio.jpg",
+        "ext": "JPG",
+        "path": "danca/53_realista_ballet_ensaio_luz_natural_estudio.jpg"
+      },
+      {
+        "name": "54_realista_danca_palco_teatro_holofotes_show.jpg",
+        "ext": "JPG",
+        "path": "danca/54_realista_danca_palco_teatro_holofotes_show.jpg"
+      },
+      {
+        "name": "55_realista_dancarinos_coreografia_grupo_palco.jpg",
+        "ext": "JPG",
+        "path": "danca/55_realista_dancarinos_coreografia_grupo_palco.jpg"
+      },
+      {
+        "name": "56_realista_danca_classica_silhueta_crepusculo.jpg",
+        "ext": "JPG",
+        "path": "danca/56_realista_danca_classica_silhueta_crepusculo.jpg"
+      },
+      {
+        "name": "57_realista_danca_salao_casal_movimento_elegante.jpg",
+        "ext": "JPG",
+        "path": "danca/57_realista_danca_salao_casal_movimento_elegante.jpg"
+      },
+      {
+        "name": "58_realista_danca_artistica_luzes_dramaticas.jpg",
+        "ext": "JPG",
+        "path": "danca/58_realista_danca_artistica_luzes_dramaticas.jpg"
+      },
+      {
+        "name": "59_realista_danca_expressao_corporal_estudio.jpg",
+        "ext": "JPG",
+        "path": "danca/59_realista_danca_expressao_corporal_estudio.jpg"
+      },
+      {
+        "name": "60_realista_danca_teatro_cortinas_movimento.jpg",
+        "ext": "JPG",
+        "path": "danca/60_realista_danca_teatro_cortinas_movimento.jpg"
+      },
+      {
+        "name": "z_svg_36_bailarina_ponta_holofote_tutu_rosa.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_36_bailarina_ponta_holofote_tutu_rosa.svg"
+      },
+      {
+        "name": "z_svg_37_tango_argentino_silhueta_rubi_paixao.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_37_tango_argentino_silhueta_rubi_paixao.svg"
+      },
+      {
+        "name": "z_svg_38_flamenco_leque_saia_escarlate_movimento.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_38_flamenco_leque_saia_escarlate_movimento.svg"
+      },
+      {
+        "name": "z_svg_39_danca_contemporanea_veu_seda_azul.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_39_danca_contemporanea_veu_seda_azul.svg"
+      },
+      {
+        "name": "z_svg_40_valsa_salao_lustre_dourado_elegancia.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_40_valsa_salao_lustre_dourado_elegancia.svg"
+      },
+      {
+        "name": "z_svg_41_hip_hop_breakdance_neon_urbano.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_41_hip_hop_breakdance_neon_urbano.svg"
+      },
+      {
+        "name": "z_svg_42_frevo_sombrinha_colorida_cultura_brasil.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_42_frevo_sombrinha_colorida_cultura_brasil.svg"
+      },
+      {
+        "name": "z_svg_43_capoeira_roda_berimbau_movimento.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_43_capoeira_roda_berimbau_movimento.svg"
+      },
+      {
+        "name": "z_svg_44_sapateado_palco_holofote_dourado_tablado.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_44_sapateado_palco_holofote_dourado_tablado.svg"
+      },
+      {
+        "name": "z_svg_45_sapateado_close_chapinhas_metal_eco.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_45_sapateado_close_chapinhas_metal_eco.svg"
+      },
+      {
+        "name": "z_svg_46_sapateado_jazz_clube_azul_meia_noite.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_46_sapateado_jazz_clube_azul_meia_noite.svg"
+      },
+      {
+        "name": "z_svg_47_sapateado_art_deco_broadway_cortinas.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_47_sapateado_art_deco_broadway_cortinas.svg"
+      },
+      {
+        "name": "z_svg_48_sapateado_tablado_madeira_ritmo_ondas.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_48_sapateado_tablado_madeira_ritmo_ondas.svg"
+      },
+      {
+        "name": "z_svg_49_sapateado_sapatos_vermelhos_verniz_palco.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_49_sapateado_sapatos_vermelhos_verniz_palco.svg"
+      },
+      {
+        "name": "z_svg_50_sapateado_sapatos_preto_e_branco_oxford.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_50_sapateado_sapatos_preto_e_branco_oxford.svg"
+      },
+      {
+        "name": "z_svg_51_sapateado_silhueta_salto_contraluz_ciano.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_51_sapateado_silhueta_salto_contraluz_ciano.svg"
+      },
+      {
+        "name": "z_svg_52_sapateado_chuva_poste_cinema_classico.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_52_sapateado_chuva_poste_cinema_classico.svg"
+      },
+      {
+        "name": "z_svg_53_sapateado_neon_cyber_pista_percussao.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_53_sapateado_neon_cyber_pista_percussao.svg"
+      },
+      {
+        "name": "z_svg_54_sapateado_minimalista_passos_partitura.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_54_sapateado_minimalista_passos_partitura.svg"
+      },
+      {
+        "name": "z_svg_55_sapateado_duo_sincronia_espelho_palco.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_55_sapateado_duo_sincronia_espelho_palco.svg"
+      },
+      {
+        "name": "z_svg_56_sapateado_ensaio_estudio_janelas_sol.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_56_sapateado_ensaio_estudio_janelas_sol.svg"
+      },
+      {
+        "name": "z_svg_57_sapateado_noir_sombra_longa_teatro.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_57_sapateado_noir_sombra_longa_teatro.svg"
+      },
+      {
+        "name": "z_svg_58_sapateado_percussao_visual_circulos_ouro.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_58_sapateado_percussao_visual_circulos_ouro.svg"
+      },
+      {
+        "name": "z_svg_59_sapateado_veludo_esmeralda_palco_cabare.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_59_sapateado_veludo_esmeralda_palco_cabare.svg"
+      },
+      {
+        "name": "z_svg_60_sapateado_ritmo_sincopado_barras_jazz.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_60_sapateado_ritmo_sincopado_barras_jazz.svg"
+      },
+      {
+        "name": "z_svg_61_sapateado_camarim_espelho_lampadas_ouro.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_61_sapateado_camarim_espelho_lampadas_ouro.svg"
+      },
+      {
+        "name": "z_svg_62_sapateado_palco_claro_editorial_minimal.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_62_sapateado_palco_claro_editorial_minimal.svg"
+      },
+      {
+        "name": "z_svg_63_sapateado_finale_teatro_confete_luzes.svg",
+        "ext": "SVG",
+        "path": "danca/z_svg_63_sapateado_finale_teatro_confete_luzes.svg"
       }
     ]
   },
@@ -3095,7 +3295,7 @@
   "musica": {
     "name": "Música",
     "icon": "🎵",
-    "count": 95,
+    "count": 115,
     "images": [
       {
         "name": "01_realista_piano_de_cauda_palco.png",
@@ -3571,6 +3771,106 @@
         "name": "63_realista_fones_ouvido_estudio_musica_urbana.jpg",
         "ext": "JPG",
         "path": "musica/63_realista_fones_ouvido_estudio_musica_urbana.jpg"
+      },
+      {
+        "name": "64_realista_piano_classico_teclas_perspectiva_luz.jpg",
+        "ext": "JPG",
+        "path": "musica/64_realista_piano_classico_teclas_perspectiva_luz.jpg"
+      },
+      {
+        "name": "65_realista_guitarra_eletrica_palco_show_rock.jpg",
+        "ext": "JPG",
+        "path": "musica/65_realista_guitarra_eletrica_palco_show_rock.jpg"
+      },
+      {
+        "name": "66_realista_bateria_acustica_pratos_visao_superior.jpg",
+        "ext": "JPG",
+        "path": "musica/66_realista_bateria_acustica_pratos_visao_superior.jpg"
+      },
+      {
+        "name": "67_realista_bateria_show_luzes_palco_percussao.jpg",
+        "ext": "JPG",
+        "path": "musica/67_realista_bateria_show_luzes_palco_percussao.jpg"
+      },
+      {
+        "name": "68_realista_violino_classico_cordas_concerto.jpg",
+        "ext": "JPG",
+        "path": "musica/68_realista_violino_classico_cordas_concerto.jpg"
+      },
+      {
+        "name": "69_realista_mesa_mixagem_estudio_gravacao_audio.jpg",
+        "ext": "JPG",
+        "path": "musica/69_realista_mesa_mixagem_estudio_gravacao_audio.jpg"
+      },
+      {
+        "name": "70_realista_microfone_palco_bokeh_roxo_ouro.jpg",
+        "ext": "JPG",
+        "path": "musica/70_realista_microfone_palco_bokeh_roxo_ouro.jpg"
+      },
+      {
+        "name": "71_realista_microfone_palco_show_iluminacao_azul.jpg",
+        "ext": "JPG",
+        "path": "musica/71_realista_microfone_palco_show_iluminacao_azul.jpg"
+      },
+      {
+        "name": "72_realista_show_luzes_violeta_concerto_palco.jpg",
+        "ext": "JPG",
+        "path": "musica/72_realista_show_luzes_violeta_concerto_palco.jpg"
+      },
+      {
+        "name": "73_realista_instrumentos_musicais_classicos_arte.jpg",
+        "ext": "JPG",
+        "path": "musica/73_realista_instrumentos_musicais_classicos_arte.jpg"
+      },
+      {
+        "name": "z_svg_51_harpa_dourada_sinfonica_concerto.svg",
+        "ext": "SVG",
+        "path": "musica/z_svg_51_harpa_dourada_sinfonica_concerto.svg"
+      },
+      {
+        "name": "z_svg_52_contrabaixo_acustico_jazz_ondas.svg",
+        "ext": "SVG",
+        "path": "musica/z_svg_52_contrabaixo_acustico_jazz_ondas.svg"
+      },
+      {
+        "name": "z_svg_53_flauta_transversal_prata_harmonia.svg",
+        "ext": "SVG",
+        "path": "musica/z_svg_53_flauta_transversal_prata_harmonia.svg"
+      },
+      {
+        "name": "z_svg_54_clave_de_sol_dourada_partitura_classica.svg",
+        "ext": "SVG",
+        "path": "musica/z_svg_54_clave_de_sol_dourada_partitura_classica.svg"
+      },
+      {
+        "name": "z_svg_55_vinil_retro_toca_discos_capa_vintage.svg",
+        "ext": "SVG",
+        "path": "musica/z_svg_55_vinil_retro_toca_discos_capa_vintage.svg"
+      },
+      {
+        "name": "z_svg_56_estudio_masterizacao_vu_meters_ambar.svg",
+        "ext": "SVG",
+        "path": "musica/z_svg_56_estudio_masterizacao_vu_meters_ambar.svg"
+      },
+      {
+        "name": "z_svg_57_big_band_metais_art_deco_ouro.svg",
+        "ext": "SVG",
+        "path": "musica/z_svg_57_big_band_metais_art_deco_ouro.svg"
+      },
+      {
+        "name": "z_svg_58_coral_acustica_catedral_vitral_luz.svg",
+        "ext": "SVG",
+        "path": "musica/z_svg_58_coral_acustica_catedral_vitral_luz.svg"
+      },
+      {
+        "name": "z_svg_59_piano_eletrico_vintage_teclas_jazz.svg",
+        "ext": "SVG",
+        "path": "musica/z_svg_59_piano_eletrico_vintage_teclas_jazz.svg"
+      },
+      {
+        "name": "z_svg_60_metronomo_classico_madeira_tempo_ritmo.svg",
+        "ext": "SVG",
+        "path": "musica/z_svg_60_metronomo_classico_madeira_tempo_ritmo.svg"
       }
     ]
   },
