@@ -1,11 +1,88 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
-<defs>
-
-</defs>
-<rect width="1920" height="1080" fill="#0e0804"/>
-    <ellipse cx="960" cy="600" rx="140" ry="220" fill="#78350f" stroke="#b45309" stroke-width="6"/>
-    <line x1="960" y1="200" x2="960" y2="850" stroke="#cbd5e1" stroke-width="3"/>
-    <line x1="945" y1="200" x2="945" y2="850" stroke="#cbd5e1" stroke-width="2.5"/>
-    <line x1="975" y1="200" x2="975" y2="850" stroke="#cbd5e1" stroke-width="3.5"/>
-    
+  <defs>
+    <linearGradient id="bg35" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#170b04"/>
+      <stop offset="50%" stop-color="#291408"/>
+      <stop offset="100%" stop-color="#0d0603"/>
+    </linearGradient>
+    <radialGradient id="amber35" cx="60%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#b45309" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="celloWood35" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="35%" stop-color="#9a3412"/>
+      <stop offset="70%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#3b1106"/>
+    </linearGradient>
+    <filter id="blur35" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg35)"/>
+  <rect width="1920" height="1080" fill="url(#amber35)"/>
+  <path d="M 40 -40 C 135 280, -45 720, 80 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.050" stroke-width="2"/>
+  <path d="M 185 -40 C 280 280, 100 720, 225 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.070" stroke-width="2"/>
+  <path d="M 330 -40 C 425 280, 245 720, 370 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.090" stroke-width="2"/>
+  <path d="M 475 -40 C 570 280, 390 720, 515 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.110" stroke-width="2"/>
+  <path d="M 620 -40 C 715 280, 535 720, 660 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.050" stroke-width="2"/>
+  <path d="M 765 -40 C 860 280, 680 720, 805 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.070" stroke-width="2"/>
+  <path d="M 910 -40 C 1005 280, 825 720, 950 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.090" stroke-width="2"/>
+  <path d="M 1055 -40 C 1150 280, 970 720, 1095 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.110" stroke-width="2"/>
+  <path d="M 1200 -40 C 1295 280, 1115 720, 1240 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.050" stroke-width="2"/>
+  <path d="M 1345 -40 C 1440 280, 1260 720, 1385 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.070" stroke-width="2"/>
+  <path d="M 1490 -40 C 1585 280, 1405 720, 1530 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.090" stroke-width="2"/>
+  <path d="M 1635 -40 C 1730 280, 1550 720, 1675 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.110" stroke-width="2"/>
+  <path d="M 1780 -40 C 1875 280, 1695 720, 1820 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.050" stroke-width="2"/>
+  <path d="M 1925 -40 C 2020 280, 1840 720, 1965 1120" fill="none" stroke="#f59e0b" stroke-opacity="0.070" stroke-width="2"/>
+  <!-- Monumental Close-Up Cello Composition -->
+  <g transform="translate(1160, 560) rotate(12) scale(1.22)">
+    <ellipse cx="15" cy="40" rx="220" ry="340" fill="#000000" opacity="0.45" filter="url(#blur35)"/>
+    <!-- Cello Sculpted Body -->
+    <path d="M 0 -300
+             C 110 -300, 158 -225, 142 -140
+             C 132 -88, 92 -72, 90 -24
+             C 88 24, 152 46, 178 112
+             C 208 195, 168 320, 0 328
+             C -168 320, -208 195, -178 112
+             C -152 46, -88 24, -90 -24
+             C -92 -72, -132 -88, -142 -140
+             C -158 -225, -110 -300, 0 -300 Z"
+          fill="url(#celloWood35)" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="5"/>
+    <!-- Purfling & Glossy Edge -->
+    <path d="M 0 -284
+             C 96 -284, 140 -216, 126 -140
+             C 118 -90, 76 -75, 74 -24
+             C 72 28, 136 52, 160 114
+             C 188 188, 150 304, 0 312
+             C -150 304, -188 188, -160 114
+             C -136 52, -72 28, -74 -24
+             C -76 -75, -118 -90, -126 -140
+             C -140 -216, -96 -284, 0 -284 Z"
+          fill="none" stroke="#fef3c7" stroke-opacity="0.3" stroke-width="2.2"/>
+    <!-- Center Flame Seam -->
+    <line x1="0" y1="-284" x2="0" y2="312" stroke="#451a03" stroke-opacity="0.35" stroke-width="2"/>
+    <!-- Elegant F-Holes -->
+    <path d="M -68 -66 C -54 -84, -42 -52, -58 10 C -72 64, -88 80, -98 62" fill="none" stroke="#1a0903" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 68 -66 C 54 -84, 42 -52, 58 10 C 72 64, 88 80, 98 62" fill="none" stroke="#1a0903" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="-62" cy="-66" r="8" fill="#1a0903"/><circle cx="-94" cy="62" r="9" fill="#1a0903"/>
+    <circle cx="62" cy="-66" r="8" fill="#1a0903"/><circle cx="94" cy="62" r="9" fill="#1a0903"/>
+    <!-- Ebony Fingerboard -->
+    <polygon points="-18,-480 18,-480 30,-28 -30,-28" fill="#0c0a09"/>
+    <!-- Carved Maple Cello Bridge -->
+    <path d="M -48 48 L 48 48 L 40 16 C 16 8, -16 8, -40 16 Z" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+    <circle cx="-16" cy="30" r="5" fill="#7c2d12"/><circle cx="16" cy="30" r="5" fill="#7c2d12"/>
+    <!-- Tailpiece + Steel Endpin -->
+    <polygon points="-32,142 32,142 16,305 -16,305" fill="#111111" stroke="#57534e" stroke-width="1.5"/>
+    <line x1="0" y1="328" x2="0" y2="490" stroke="#cbd5e1" stroke-width="7"/>
+    <!-- 4 Resonating Metallic Cello Strings -->
+    <line x1="-12" y1="-480" x2="-16" y2="148" stroke="#fef08a" stroke-width="2.4" opacity="0.92"/>
+    <line x1="-4" y1="-480" x2="-5" y2="148" stroke="#fde68a" stroke-width="2.1" opacity="0.92"/>
+    <line x1="4" y1="-480" x2="5" y2="148" stroke="#fcd34d" stroke-width="1.8" opacity="0.92"/>
+    <line x1="12" y1="-480" x2="16" y2="148" stroke="#f59e0b" stroke-width="1.6" opacity="0.92"/>
+  </g>
+  <circle cx="260" cy="320" r="75" fill="#f59e0b" opacity="0.08"/>
+  <circle cx="520" cy="790" r="60" fill="#fde68a" opacity="0.07"/>
+  <circle cx="1680" cy="240" r="80" fill="#ea580c" opacity="0.08"/>
 </svg>

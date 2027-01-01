@@ -1,9 +1,88 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
-<defs>
-
-</defs>
-<rect width="1920" height="1080" fill="#0c0904"/>
-    <path d="M 920 350 L 920 620 C 920 720, 1020 720, 1020 620 L 1050 520" fill="none" stroke="#f59e0b" stroke-width="24" stroke-linecap="round"/>
-    <ellipse cx="1060" cy="500" rx="35" ry="50" fill="#fbbf24" stroke="#d97706" stroke-width="4"/>
-    
+  <defs>
+    <linearGradient id="bg32" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0816"/>
+      <stop offset="48%" stop-color="#1d1128"/>
+      <stop offset="100%" stop-color="#1c0d07"/>
+    </linearGradient>
+    <radialGradient id="spot32" cx="62%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#ea580c" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brass32" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="32%" stop-color="#f59e0b"/>
+      <stop offset="70%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+    <radialGradient id="bell32" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#78350f"/>
+      <stop offset="65%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </radialGradient>
+    <filter id="smoke32" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+    <filter id="soft32" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg32)"/>
+  <rect width="1920" height="1080" fill="url(#spot32)"/>
+  <!-- Jazz Club Volumetric Smoke Ribbons -->
+  <path d="M -80 860 C 260 660, 520 790, 840 520 C 1100 300, 1460 440, 1980 180" fill="none" stroke="#93c5fd" stroke-opacity="0.13" stroke-width="110" filter="url(#smoke32)"/>
+  <path d="M -60 620 C 320 440, 680 680, 1080 460 C 1380 290, 1660 460, 1980 340" fill="none" stroke="#fbbf24" stroke-opacity="0.12" stroke-width="90" filter="url(#smoke32)"/>
+  <path d="M 180 1020 C 560 760, 820 820, 1220 560 C 1520 360, 1740 540, 1960 460" fill="none" stroke="#c084fc" stroke-opacity="0.10" stroke-width="85" filter="url(#smoke32)"/>
+  <!-- Spotlight Cone -->
+  <polygon points="1080,-40 1320,-40 1660,1100 720,1100" fill="#fbbf24" opacity="0.06" filter="url(#smoke32)"/>
+  <!-- Sculptural Alto Saxophone -->
+  <g transform="translate(1150, 565) rotate(-10)">
+    <!-- Soft Glow behind Sax -->
+    <ellipse cx="40" cy="40" rx="220" ry="310" fill="#f59e0b" opacity="0.14" filter="url(#smoke32)"/>
+    <!-- Neck & Mouthpiece -->
+    <path d="M -175 -310 C -115 -345, -62 -315, -48 -245" fill="none" stroke="url(#brass32)" stroke-width="20" stroke-linecap="round"/>
+    <path d="M -215 -292 L -162 -318 L -156 -302 L -208 -282 Z" fill="#0f172a" stroke="#94a3b8" stroke-width="1.5"/>
+    <!-- Main Conical Body Tube + U-Bow + Ascending Bell -->
+    <path d="M -48 -245
+             L -32 165
+             C -28 295, 138 300, 152 165
+             L 175 -20"
+          fill="none" stroke="url(#brass32)" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Specular Metallic Highlight along tube -->
+    <path d="M -60 -235
+             L -44 162
+             C -40 272, 118 278, 136 160
+             L 158 -15"
+          fill="none" stroke="#fef9c3" stroke-opacity="0.55" stroke-width="10" stroke-linecap="round"/>
+    <!-- Flared Bell Rim & Inner Opening -->
+    <ellipse cx="182" cy="-42" rx="92" ry="44" transform="rotate(-18 182 -42)" fill="url(#bell32)" stroke="#fef08a" stroke-width="5"/>
+    <ellipse cx="182" cy="-44" rx="68" ry="28" transform="rotate(-18 182 -44)" fill="#2e1005" opacity="0.82"/>
+    <!-- Bell Brace & Key Guards -->
+    <line x1="2" y1="88" x2="122" y2="88" stroke="url(#brass32)" stroke-width="12" stroke-linecap="round"/>
+    <path d="M -18 122 C 22 142, 48 168, 52 215" fill="none" stroke="#fef08a" stroke-opacity="0.7" stroke-width="4"/>
+    <!-- Precision Pearl Key Cups along body -->
+    <g fill="#fefce8" stroke="#92400e" stroke-width="2.5">
+      <circle cx="-44" cy="-165" r="11"/>
+      <circle cx="-42" cy="-125" r="12"/>
+      <circle cx="-40" cy="-85" r="12"/>
+      <circle cx="-38" cy="-35" r="13"/>
+      <circle cx="-36" cy="12" r="13"/>
+      <circle cx="-34" cy="58" r="14"/>
+      <circle cx="-30" cy="108" r="15"/>
+    </g>
+    <!-- Side Key Rods -->
+    <line x1="-10" y1="-190" x2="4" y2="135" stroke="#fef08a" stroke-opacity="0.75" stroke-width="3.5"/>
+    <line x1="-68" y1="-175" x2="-58" y2="118" stroke="#d97706" stroke-width="3"/>
+    <!-- Radiating golden jazz harmonic arcs from bell -->
+    <path d="M 240 -120 C 295 -165, 360 -150, 390 -90" fill="none" stroke="#fde68a" stroke-opacity="0.4" stroke-width="3"/>
+    <path d="M 265 -155 C 345 -220, 440 -195, 485 -115" fill="none" stroke="#fbbf24" stroke-opacity="0.25" stroke-width="2.5"/>
+    <path d="M 290 -190 C 395 -275, 520 -240, 575 -140" fill="none" stroke="#f59e0b" stroke-opacity="0.14" stroke-width="2"/>
+  </g>
+  <circle cx="320" cy="260" r="52" fill="#fbbf24" opacity="0.09"/>
+  <circle cx="480" cy="740" r="88" fill="#38bdf8" opacity="0.07"/>
+  <circle cx="1580" cy="240" r="68" fill="#f59e0b" opacity="0.11"/>
+  <circle cx="1440" cy="790" r="44" fill="#fde68a" opacity="0.09"/>
+  <circle cx="820" cy="180" r="32" fill="#fb7185" opacity="0.08"/>
+  <circle cx="1680" cy="520" r="95" fill="#a855f7" opacity="0.07"/>
 </svg>

@@ -1,12 +1,85 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
-<defs>
-
-</defs>
-<rect width="1920" height="1080" fill="#0b0804"/>
-    <line x1="750" y1="540" x2="1150" y2="540" stroke="#f59e0b" stroke-width="16"/>
-    <polygon points="1150,540 1250,450 1250,630" fill="#fbbf24"/>
-    <rect x="880" y="480" width="16" height="60" fill="#f59e0b"/>
-    <rect x="920" y="480" width="16" height="60" fill="#f59e0b"/>
-    <rect x="960" y="480" width="16" height="60" fill="#f59e0b"/>
-    
+  <defs>
+    <linearGradient id="bg37" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#041518"/>
+      <stop offset="50%" stop-color="#0a252a"/>
+      <stop offset="100%" stop-color="#171008"/>
+    </linearGradient>
+    <radialGradient id="goldGlow37" cx="68%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#d97706" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bronze37" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="35%" stop-color="#f59e0b"/>
+      <stop offset="72%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+    <filter id="blur37" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg37)"/>
+  <rect width="1920" height="1080" fill="url(#goldGlow37)"/>
+  <!-- Art Deco Framing Geometry -->
+  <rect x="60" y="60" width="1800" height="960" fill="none" stroke="#fbbf24" stroke-opacity="0.14" stroke-width="2"/>
+  <rect x="78" y="78" width="1764" height="924" fill="none" stroke="#2dd4bf" stroke-opacity="0.10" stroke-width="1"/>
+  <line x1="1350" y1="520" x2="1805.0" y2="14.7" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="1870.9" y2="82.9" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="1926.7" y2="159.7" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="1971.2" y2="243.4" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="2003.7" y2="332.6" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="2023.4" y2="425.4" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="2030.0" y2="520.0" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="2023.4" y2="614.6" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="2003.7" y2="707.4" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="1971.2" y2="796.6" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="1926.7" y2="880.3" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="1870.9" y2="957.1" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <line x1="1350" y1="520" x2="1805.0" y2="1025.3" stroke="#fbbf24" stroke-opacity="0.11" stroke-width="2.2"/>
+  <!-- Curved Acoustic Ribbons -->
+  <path d="M -60 720 C 420 560, 880 790, 1980 480" fill="none" stroke="#2dd4bf" stroke-opacity="0.16" stroke-width="3"/>
+  <path d="M -60 760 C 460 610, 920 830, 1980 540" fill="none" stroke="#fbbf24" stroke-opacity="0.16" stroke-width="2"/>
+  <!-- Sculpted Bronze Jazz Trumpet -->
+  <g transform="translate(920, 560) rotate(-8)">
+    <ellipse cx="160" cy="0" rx="340" ry="120" fill="#f59e0b" opacity="0.14" filter="url(#blur37)"/>
+    <!-- Lower Tuning Slide Loop -->
+    <path d="M -290 12 L 220 12 C 268 12, 268 78, 220 78 L -170 78 C -212 78, -212 12, -170 12" fill="none" stroke="url(#bronze37)" stroke-width="20" stroke-linejoin="round"/>
+    <!-- Main Leadpipe + Flared Bell -->
+    <path d="M -420 -26 L 145 -26 C 245 -26, 330 -55, 425 -132 L 425 84 C 330 6, 245 -6, 145 -6 L -420 -6 Z" fill="url(#bronze37)" stroke="#fef08a" stroke-opacity="0.55" stroke-width="2"/>
+    <!-- Bell Opening Interior -->
+    <ellipse cx="425" cy="-24" rx="28" ry="108" fill="#451a03" stroke="#fef08a" stroke-width="4"/>
+    <ellipse cx="420" cy="-24" rx="18" ry="86" fill="#78350f" opacity="0.7"/>
+    <!-- Mouthpiece -->
+    <path d="M -465 -36 L -432 -24 L -418 -24 L -418 -8 L -432 -8 L -465 4 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+    <!-- 3 Precision Piston Valve Casings -->
+    <g>
+      <rect x="-42" y="-42" width="26" height="126" rx="6" fill="url(#bronze37)" stroke="#fef08a" stroke-width="1.5"/>
+      <rect x="-2" y="-42" width="26" height="126" rx="6" fill="url(#bronze37)" stroke="#fef08a" stroke-width="1.5"/>
+      <rect x="38" y="-42" width="26" height="126" rx="6" fill="url(#bronze37)" stroke="#fef08a" stroke-width="1.5"/>
+      <!-- Valve Stems & Mother-of-Pearl Caps -->
+      <rect x="-34" y="-74" width="10" height="32" fill="#e2e8f0"/>
+      <ellipse cx="-29" cy="-76" rx="14" ry="5" fill="#fefce8" stroke="#d97706" stroke-width="2"/>
+      <rect x="6" y="-74" width="10" height="32" fill="#e2e8f0"/>
+      <ellipse cx="11" cy="-76" rx="14" ry="5" fill="#fefce8" stroke="#d97706" stroke-width="2"/>
+      <rect x="46" y="-74" width="10" height="32" fill="#e2e8f0"/>
+      <ellipse cx="51" cy="-76" rx="14" ry="5" fill="#fefce8" stroke="#d97706" stroke-width="2"/>
+    </g>
+    <!-- Finger Hook & Ring -->
+    <path d="M 92 -26 C 118 -58, 152 -48, 146 -26" fill="none" stroke="url(#bronze37)" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="-112" cy="96" r="18" fill="none" stroke="url(#bronze37)" stroke-width="7"/>
+  </g>
+  <g fill="#fde68a" opacity="0.34">
+    <ellipse cx="1475" cy="395" rx="14" ry="10" transform="rotate(-20 1475 395)"/>
+    <rect x="1486" y="325" width="4" height="70"/>
+    <ellipse cx="1560" cy="365" rx="14" ry="10" transform="rotate(-20 1560 365)"/>
+    <rect x="1571" y="295" width="4" height="70"/>
+    <polygon points="1486,325 1575,295 1575,307 1486,337"/>
+    <ellipse cx="1635" cy="485" rx="13" ry="9" transform="rotate(-20 1635 485)"/>
+    <rect x="1645" y="420" width="4" height="65"/>
+    <path d="M 1649 420 C 1676 430, 1680 456, 1658 468" fill="none" stroke="#fde68a" stroke-width="4"/>
+    <ellipse cx="1535" cy="645" rx="12" ry="8.5" transform="rotate(-20 1535 645)"/>
+    <rect x="1544" y="585" width="3.5" height="60"/>
+  </g>
 </svg>

@@ -1,15 +1,103 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
-<defs>
+  <defs>
+    <linearGradient id="bg33" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b16"/>
+      <stop offset="50%" stop-color="#0b162a"/>
+      <stop offset="100%" stop-color="#170f1d"/>
+    </linearGradient>
+    <radialGradient id="cyanBack33" cx="55%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cymbal33" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="40%" stop-color="#f59e0b"/>
+      <stop offset="75%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <radialGradient id="kick33" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <linearGradient id="shell33" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="35%" stop-color="#dc2626"/>
+      <stop offset="70%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#450a0a"/>
+    </linearGradient>
+    <filter id="blur33" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg33)"/>
+  <rect width="1920" height="1080" fill="url(#cyanBack33)"/>
+  <!-- Volumetric Studio Backlight Beams -->
+  <polygon points="480,-40 620,-40 1280,980 860,980" fill="#38bdf8" opacity="0.08" filter="url(#blur33)"/>
+  <polygon points="1480,-40 1620,-40 1160,980 780,980" fill="#fbbf24" opacity="0.08" filter="url(#blur33)"/>
+  <!-- Studio Floor -->
+  <rect x="0" y="835" width="1920" height="245" fill="#04070f"/>
+  <line x1="0" y1="835" x2="1920" y2="835" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <ellipse cx="1040" cy="852" rx="430" ry="30" fill="#38bdf8" opacity="0.12" filter="url(#blur33)"/>
+  <!-- Acoustic Drum Kit -->
+  <g>
+    <!-- Chrome Cymbal Stands -->
+    <line x1="650" y1="360" x2="650" y2="835" stroke="#cbd5e1" stroke-width="6"/>
+    <line x1="650" y1="775" x2="595" y2="848" stroke="#94a3b8" stroke-width="5"/>
+    <line x1="650" y1="775" x2="705" y2="848" stroke="#94a3b8" stroke-width="5"/>
+    <line x1="785" y1="295" x2="785" y2="835" stroke="#cbd5e1" stroke-width="6"/>
+    <line x1="1305" y1="315" x2="1305" y2="835" stroke="#cbd5e1" stroke-width="6"/>
+    <line x1="1435" y1="400" x2="1435" y2="835" stroke="#cbd5e1" stroke-width="6"/>
+    <line x1="1435" y1="775" x2="1380" y2="848" stroke="#94a3b8" stroke-width="5"/>
+    <line x1="1435" y1="775" x2="1490" y2="848" stroke="#94a3b8" stroke-width="5"/>
+    <!-- Crash & Ride Brass Cymbals with Shimmer Halos -->
+    <ellipse cx="785" cy="295" rx="135" ry="26" transform="rotate(-12 785 295)" fill="#fbbf24" opacity="0.22" filter="url(#blur33)"/>
+    <ellipse cx="785" cy="295" rx="125" ry="18" transform="rotate(-12 785 295)" fill="url(#cymbal33)" stroke="#fef9c3" stroke-width="2"/>
+    <ellipse cx="785" cy="290" rx="22" ry="7" transform="rotate(-12 785 290)" fill="#fef08a"/>
 
-</defs>
-<rect width="1920" height="1080" fill="#080a12"/>
-    <!-- Snare -->
-    <ellipse cx="960" cy="620" rx="90" ry="30" fill="#e2e8f0" stroke="#475569" stroke-width="4"/>
-    <!-- Toms -->
-    <ellipse cx="860" cy="500" rx="70" ry="25" fill="#3b82f6" stroke="#1d4ed8" stroke-width="4"/>
-    <ellipse cx="1060" cy="500" rx="70" ry="25" fill="#3b82f6" stroke="#1d4ed8" stroke-width="4"/>
-    <!-- Cymbals -->
-    <ellipse cx="720" cy="420" rx="90" ry="18" fill="#fbbf24" stroke="#d97706" stroke-width="3"/>
-    <ellipse cx="1200" cy="420" rx="90" ry="18" fill="#fbbf24" stroke="#d97706" stroke-width="3"/>
-    
+    <ellipse cx="1305" cy="315" rx="145" ry="28" transform="rotate(14 1305 315)" fill="#fbbf24" opacity="0.22" filter="url(#blur33)"/>
+    <ellipse cx="1305" cy="315" rx="138" ry="20" transform="rotate(14 1305 315)" fill="url(#cymbal33)" stroke="#fef9c3" stroke-width="2"/>
+    <ellipse cx="1305" cy="310" rx="24" ry="7" transform="rotate(14 1305 310)" fill="#fef08a"/>
+
+    <ellipse cx="1435" cy="400" rx="115" ry="16" transform="rotate(8 1435 400)" fill="url(#cymbal33)" stroke="#fef9c3" stroke-width="2"/>
+    <!-- Hi-Hat Pair -->
+    <ellipse cx="650" cy="465" rx="86" ry="13" fill="url(#cymbal33)"/>
+    <ellipse cx="650" cy="476" rx="86" ry="13" fill="#b45309" stroke="#fde68a" stroke-width="1.5"/>
+
+    <!-- Twin Mounted Rack Toms -->
+    <rect x="855" y="425" width="142" height="108" rx="14" fill="url(#shell33)" stroke="#e2e8f0" stroke-width="4"/>
+    <ellipse cx="926" cy="425" rx="71" ry="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+    <rect x="1082" y="425" width="148" height="114" rx="14" fill="url(#shell33)" stroke="#e2e8f0" stroke-width="4"/>
+    <ellipse cx="1156" cy="425" rx="74" ry="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+
+    <!-- Snare Drum (Left) -->
+    <line x1="760" y1="640" x2="760" y2="838" stroke="#94a3b8" stroke-width="6"/>
+    <rect x="688" y="575" width="144" height="68" rx="8" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+    <ellipse cx="760" cy="575" rx="72" ry="13" fill="#f8fafc"/>
+
+    <!-- Floor Tom (Right) -->
+    <line x1="1250" y1="735" x2="1240" y2="842" stroke="#94a3b8" stroke-width="5"/>
+    <line x1="1385" y1="735" x2="1395" y2="842" stroke="#94a3b8" stroke-width="5"/>
+    <rect x="1238" y="578" width="158" height="162" rx="12" fill="url(#shell33)" stroke="#e2e8f0" stroke-width="4"/>
+    <ellipse cx="1317" cy="578" rx="79" ry="15" fill="#f8fafc"/>
+
+    <!-- Central Bass Kick Drum -->
+    <circle cx="1040" cy="675" r="172" fill="#991b1b" stroke="#e2e8f0" stroke-width="9"/>
+    <circle cx="1040" cy="675" r="150" fill="url(#kick33)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2.5"/>
+    <circle cx="1095" cy="725" r="34" fill="#020617" stroke="#64748b" stroke-width="3"/>
+    <circle cx="1198.0" cy="675.0" r="5" fill="#e2e8f0"/>
+    <circle cx="1167.8" cy="767.9" r="5" fill="#e2e8f0"/>
+    <circle cx="1088.8" cy="825.3" r="5" fill="#e2e8f0"/>
+    <circle cx="991.2" cy="825.3" r="5" fill="#e2e8f0"/>
+    <circle cx="912.2" cy="767.9" r="5" fill="#e2e8f0"/>
+    <circle cx="882.0" cy="675.0" r="5" fill="#e2e8f0"/>
+    <circle cx="912.2" cy="582.1" r="5" fill="#e2e8f0"/>
+    <circle cx="991.2" cy="524.7" r="5" fill="#e2e8f0"/>
+    <circle cx="1088.8" cy="524.7" r="5" fill="#e2e8f0"/>
+    <circle cx="1167.8" cy="582.1" r="5" fill="#e2e8f0"/>
+    <!-- Crossed Drumsticks Accent -->
+    <line x1="990" y1="645" x2="1080" y2="695" stroke="#fde68a" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <line x1="1080" y1="645" x2="990" y2="695" stroke="#fde68a" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  </g>
 </svg>
