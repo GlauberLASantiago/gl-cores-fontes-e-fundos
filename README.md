@@ -1,7 +1,7 @@
 # Gl Cores Fontes e Fundos - Fundos, Paletas, Tipografia & Layouts Web
 
 Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essencial para criação de interfaces, apresentações e *vibe coding***:
-1. **🖼️ Galeria de Fundos Visuais em Alta Resolução** (`index.html` — 1.000 fundos em 17 categorias: JPG, PNG e SVG)
+1. **🖼️ Galeria de Fundos Visuais em Alta Resolução** (`index.html` — 1.170 fundos em 17 categorias: JPG, PNG e SVG)
 2. **🎨 Gerador de Paletas de Cores** (`paletas.html` — 52 paletas selecionadas com cópia em 1 clique)
 3. **🔤 Catálogo de Tipografia & Pares do Google Fonts** (`fontes.html` — 40 pares com demonstrações visuais reais de títulos, subtítulos e textos)
 4. **📐 Catálogo de Layouts Web Completos** (`layouts.html` — 14 estruturas completas com mini-preview vivo, simulador interativo, prompt IA e Construtor Combinado)
@@ -42,24 +42,24 @@ Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essenci
 - Cópia instantânea dos códigos hexadecimais com 1 clique (com suporte para `navigator.clipboard` e *fallback*).
 - Navegação integrada e fluida com a galeria de fundos.
 
-### 4. 🖼️ Catálogo Multicategorias de Fundos (`index.html` — 1.000 Fundos em Alta Resolução em 17 Categorias: 647 PNGs, 294 SVGs e 59 JPGs):
-- 🎨 **Abstrato (126 fundos):** Prismas de refração, cristais de bismuto, opala de fogo, malaquita, geodos de ametista, bolhas de sabão, ferrofluidos, veios de mármore dourado, esculturas de vidro soprado, tinta em água, padrões de gelo e resina, além de malhas e vetores 3D.
-- 🏛️ **Arquitetura & Interiores (40 fundos):** Museus minimalistas e curvas do Guggenheim, fachadas brutalistas de concreto, galerias de arte iluminadas, bibliotecas modernas em madeira, catedrais góticas com vitrais, lofts industriais, pavilhões japoneses, escadarias helicoidais e pontes estaiadas.
-- 🌌 **Espaço & Astronomia (40 fundos):** Nebulosa de Órion, Pilares da Criação, Nebulosa Cabeça de Cavalo, Galáxias de Andrômeda e Sombrero, Via Láctea no deserto, anéis de Saturno, crateras da Lua, Estação Espacial Internacional, eclipses solares, Marte e lançamentos de foguetes.
-- ☕ **Gastronomia & Cafeteria (40 fundos):** Café expresso com latte art, grãos torrados, cappuccinos, pães artesanais de fermentação natural, especiarias coloridas, chocolate amargo gourmet, taças de vinho em adega, cerimônia do chá matcha, frutas vermelhas, massas artesanais, mel no favo, croissants, macarons e tábuas de queijos.
-- 🏆 **Esportes & Movimento (40 fundos):** Atletismo em pista, natação olímpica, surf em ondas tubulares, ciclismo de montanha, estádios iluminados, basquete urbano ao pôr do sol, escalada em rocha, ginástica artística, esqui alpino, vela oceânica, artes marciais, tênis no saibro, skate, remo e yoga.
-- 🧬 **Ciência & Biotecnologia (40 fundos):** Dupla hélice de DNA, microscopia de células fluorescentes, neurônios e sinapses, laboratórios de biotecnologia, cristais sob luz polarizada, placas de Petri, estruturas moleculares, pipetas de precisão, glóbulos vermelhos, aceleradores de partículas e óptica a laser.
-- 🎬 **Cinema & Audiovisual (40 fundos):** Câmeras de cinema no set, claquetes de filmagem, salas de cinema clássicas e teatros de ópera, lentes anamórficas, projetores 35mm, rolos de película, palcos com cortinas de veludo, iluminação de estúdio, cadeira de diretor, ilhas de edição e estética film noir.
-- 💃 **Dança (75 fundos):** Bailarinas clássicas na ponta, Lago dos Cisnes, Bharatanatyam indiano, acrobacia aérea em tecido, casais de tango argentino, b-boys de breakdance, dançarinas de flamenco, salsa latina, dança contemporânea, hip hop, valsa de salão, frevo e capoeira.
-- 🎓 **Educação (75 fundos):** Bibliotecas históricas, anfiteatros universitários, globos terrestres antigos, planetários, oficinas maker, estudantes no campus, laboratórios de química, microscópios, formaturas, observatórios, salas de aula modernas e robótica educacional.
-- 🎵 **Música (85 fundos):** Pianos de cauda sob holofote, violoncelos, harpas sinfônicas, sintetizadores modulares, guitarras elétricas, violinos clássicos, baterias acústicas, saxofone no jazz, cantores com microfone vintage, mesas de som de estúdio, orquestras e DJs.
-- 🌿 **Natureza (75 fundos):** Florestas de bambu em Kyoto, cânions de arenito, lagos glaciais turquesa, cavernas de gelo azul, leões na savana, tigres de bengala, lobos na neve, águias em voo, baleias jubarte, recifes de corais, auroras boreais e montanhas alpinas.
-- ⚡ **Tecnologia (75 fundos):** Robôs humanoides, feixes de fibra óptica, supercomputadores HPC, usinas solares, braços robóticos industriais, servidores de data center, microprocessadores de silício, lançamentos espaciais, drones, realidade virtual e computadores quânticos.
-- 📸 **Fotografia & Técnicas Visuais (55 fundos):** Longa exposição de trilhas de estrelas, hora azul urbana, reflexos em poças d'água, contraluz e neblina matinal, interiores modernos, paisagens abertas, bokeh noturno, retratos P&B e dramáticos, macro e olho de peixe.
-- 🖌️ **Estilos Artísticos & Pinturas (66 fundos):** Mosaicos bizantinos dourados, afrescos renascentistas, xilogravuras, caligrafia em nanquim, azulejaria portuguesa, pinturas a óleo, aquarelas botânicas, gravuras ukiyo-e, pop art, Art Nouveau, mangás, animes e arte barroca.
-- 💻 **Digitais & Vetores (48 fundos):** Instalações de LED imersivas, projeção mapeada, arte generativa fractal, esculturas neon, pixel art 16-bit, mascotes esportivos, papercraft geométrico, stickers kawaii, espaços de trabalho, sumi-e oriental, vitrais e vetores synthwave/glassmorphism.
-- 🌐 **Modelos 3D & Esculturas (40 fundos):** Impressão 3D em resina, maquetes arquitetônicas, esculturas em bronze, esculturas cinéticas, dioramas em miniatura, cerâmica raku, cristais lapidados, kirigami, quartos isométricos 3D, esculturas em mármore, entalhes em madeira e origamis.
-- ✨ **Alta Performance (40 fundos):** Superesportivos aerodinâmicos, mecanismos de relógios turbilhão, trama de fibra de carbono, jatos supersônicos, turbinas de titânio, macro de olho humano, estética retro anos 80 synthwave, câmeras vintage, graffiti urbano e realismo fantástico.
+### 4. 🖼️ Catálogo Multicategorias de Fundos (`index.html` — 1.170 Fundos em Alta Resolução em 17 Categorias: 647 PNGs, 294 SVGs e 229 JPGs):
+- 🎨 **Abstrato (136 fundos):** Prismas de refração, cristais de bismuto, opala de fogo, malaquita, geodos de ametista, bolhas de sabão, ferrofluidos, veios de mármore dourado, esculturas de vidro soprado, tinta em água, padrões de gelo e resina, além de malhas e vetores 3D.
+- 🏛️ **Arquitetura & Interiores (50 fundos):** Museus minimalistas e curvas do Guggenheim, fachadas brutalistas de concreto, galerias de arte iluminadas, bibliotecas modernas em madeira, catedrais góticas com vitrais, lofts industriais, pavilhões japoneses, escadarias helicoidais e pontes estaiadas.
+- 🌌 **Espaço & Astronomia (50 fundos):** Nebulosa de Órion, Pilares da Criação, Nebulosa Cabeça de Cavalo, Galáxias de Andrômeda e Sombrero, Via Láctea no deserto, anéis de Saturno, crateras da Lua, Estação Espacial Internacional, eclipses solares, Marte e lançamentos de foguetes.
+- ☕ **Gastronomia & Cafeteria (50 fundos):** Café expresso com latte art, grãos torrados, cappuccinos, pães artesanais de fermentação natural, especiarias coloridas, chocolate amargo gourmet, taças de vinho em adega, cerimônia do chá matcha, frutas vermelhas, massas artesanais, mel no favo, croissants, macarons e tábuas de queijos.
+- 🏆 **Esportes & Movimento (50 fundos):** Atletismo em pista, natação olímpica, surf em ondas tubulares, ciclismo de montanha, estádios iluminados, basquete urbano ao pôr do sol, escalada em rocha, ginástica artística, esqui alpino, vela oceânica, artes marciais, tênis no saibro, skate, remo e yoga.
+- 🧬 **Ciência & Biotecnologia (50 fundos):** Dupla hélice de DNA, microscopia de células fluorescentes, neurônios e sinapses, laboratórios de biotecnologia, cristais sob luz polarizada, placas de Petri, estruturas moleculares, pipetas de precisão, glóbulos vermelhos, aceleradores de partículas e óptica a laser.
+- 🎬 **Cinema & Audiovisual (50 fundos):** Câmeras de cinema no set, claquetes de filmagem, salas de cinema clássicas e teatros de ópera, lentes anamórficas, projetores 35mm, rolos de película, palcos com cortinas de veludo, iluminação de estúdio, cadeira de diretor, ilhas de edição e estética film noir.
+- 💃 **Dança (85 fundos):** Bailarinas clássicas na ponta, Lago dos Cisnes, Bharatanatyam indiano, acrobacia aérea em tecido, casais de tango argentino, b-boys de breakdance, dançarinas de flamenco, salsa latina, dança contemporânea, hip hop, valsa de salão, frevo e capoeira.
+- 🎓 **Educação (85 fundos):** Bibliotecas históricas, anfiteatros universitários, globos terrestres antigos, planetários, oficinas maker, estudantes no campus, laboratórios de química, microscópios, formaturas, observatórios, salas de aula modernas e robótica educacional.
+- 🎵 **Música (95 fundos):** Pianos de cauda sob holofote, violoncelos, harpas sinfônicas, sintetizadores modulares, guitarras elétricas, violinos clássicos, baterias acústicas, saxofone no jazz, cantores com microfone vintage, mesas de som de estúdio, orquestras e DJs.
+- 🌿 **Natureza (85 fundos):** Florestas de bambu em Kyoto, cânions de arenito, lagos glaciais turquesa, cavernas de gelo azul, leões na savana, tigres de bengala, lobos na neve, águias em voo, baleias jubarte, recifes de corais, auroras boreais e montanhas alpinas.
+- ⚡ **Tecnologia (85 fundos):** Robôs humanoides, feixes de fibra óptica, supercomputadores HPC, usinas solares, braços robóticos industriais, servidores de data center, microprocessadores de silício, lançamentos espaciais, drones, realidade virtual e computadores quânticos.
+- 📸 **Fotografia & Técnicas Visuais (65 fundos):** Longa exposição de trilhas de estrelas, hora azul urbana, reflexos em poças d'água, contraluz e neblina matinal, interiores modernos, paisagens abertas, bokeh noturno, retratos P&B e dramáticos, macro e olho de peixe.
+- 🖌️ **Estilos Artísticos & Pinturas (76 fundos):** Mosaicos bizantinos dourados, afrescos renascentistas, xilogravuras, caligrafia em nanquim, azulejaria portuguesa, pinturas a óleo, aquarelas botânicas, gravuras ukiyo-e, pop art, Art Nouveau, mangás, animes e arte barroca.
+- 💻 **Digitais & Vetores (58 fundos):** Instalações de LED imersivas, projeção mapeada, arte generativa fractal, esculturas neon, pixel art 16-bit, mascotes esportivos, papercraft geométrico, stickers kawaii, espaços de trabalho, sumi-e oriental, vitrais e vetores synthwave/glassmorphism.
+- 🌐 **Modelos 3D & Esculturas (50 fundos):** Impressão 3D em resina, maquetes arquitetônicas, esculturas em bronze, esculturas cinéticas, dioramas em miniatura, cerâmica raku, cristais lapidados, kirigami, quartos isométricos 3D, esculturas em mármore, entalhes em madeira e origamis.
+- ✨ **Alta Performance (50 fundos):** Superesportivos aerodinâmicos, mecanismos de relógios turbilhão, trama de fibra de carbono, jatos supersônicos, turbinas de titânio, macro de olho humano, estética retro anos 80 synthwave, câmeras vintage, graffiti urbano e realismo fantástico.
 
 ### 5. 🖥️ Simulador de Interface (UI Mockup Tester):
 - No modal de visualização em tela cheia da galeria de fundos, ative o botão **"Simular Interface UI"** para projetar um card com títulos, textos e botões reais sobre o fundo selecionado, avaliando contraste e legibilidade.
@@ -73,7 +73,7 @@ Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essenci
 
 ```text
 fundos/
-├── index.html         # Galeria de 1.000 Fundos Visuais (HTML5, CSS3 Glassmorphism, JS)
+├── index.html         # Galeria de 1.170 Fundos Visuais (HTML5, CSS3 Glassmorphism, JS)
 ├── paletas.html       # Gerador de 52 Paletas de Cores (TailwindCSS, JS)
 ├── fontes.html        # Catálogo de 40 Pares Tipográficos Google Fonts (TailwindCSS, JS)
 ├── layouts.html       # Catálogo de 14 Layouts Web Completos + Construtor Combinado
