@@ -42,7 +42,7 @@ Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essenci
 - Cópia instantânea dos códigos hexadecimais com 1 clique (com suporte para `navigator.clipboard` e *fallback*).
 - Navegação integrada e fluida com a galeria de fundos.
 
-### 4. 🖼️ Catálogo Multicategorias de Fundos (`index.html` — 1.310 Fundos em Alta Resolução em 25 Categorias: 647 PNGs, 354 SVGs e 309 JPGs):
+### 4. 🖼️ Catálogo Multicategorias de Fundos (`index.html` — 1.310 Fundos em Alta Resolução em 25 Categorias: 647 PNGs, 294 SVGs e 369 JPGs):
 - 🎨 **Abstrato (136 fundos):** Prismas de refração, cristais de bismuto, opala de fogo, malaquita, geodos de ametista, bolhas de sabão, ferrofluidos, veios de mármore dourado, esculturas de vidro soprado, tinta em água, padrões de gelo e resina, além de malhas e vetores 3D.
 - 🏛️ **Arquitetura & Interiores (50 fundos):** Museus minimalistas e curvas do Guggenheim, fachadas brutalistas de concreto, galerias de arte iluminadas, bibliotecas modernas em madeira, catedrais góticas com vitrais, lofts industriais, pavilhões japoneses, escadarias helicoidais e pontes estaiadas.
 - 🌌 **Espaço & Astronomia (50 fundos):** Nebulosa de Órion, Pilares da Criação, Nebulosa Cabeça de Cavalo, Galáxias de Andrômeda e Sombrero, Via Láctea no deserto, anéis de Saturno, crateras da Lua, Estação Espacial Internacional, eclipses solares, Marte e lançamentos de foguetes.
@@ -67,7 +67,7 @@ Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essenci
 - 🤝 **Inclusão & Pessoas (10 fundos):** Colaboração, diversidade humana, oficinas comunitárias, educação infantil, diálogo intergeracional, voluntariado, cultura popular e mentoria.
 - 🌱 **Sustentabilidade & ODS (10 fundos):** Biodiversidade, energia solar fotovoltaica, conservação ambiental, cidades verdes, mobilidade sustentável, florestas, águas limpas, agricultura orgânica e ODS.
 - 📚 **Livros & Editorial (10 fundos):** Livros abertos, pilhas editoriais, escrita autoral, publicações, acervos, livrarias, clubes de leitura, leitura digital e capas minimalistas com espaço para texto.
-- 🎉 **Datas & Institucional (10 fundos):** Banners vetoriais limpos prontos para texto: Volta às Aulas, Dia dos Professores, Dia do Livro, Ciência, Mulheres, Consciência Negra, Meio Ambiente, Músico, Boas-Festas e Ano-Novo.
+- 🎉 **Datas & Institucional (10 fundos):** Fotografias realistas temáticas para campanhas e datas comemorativas: Volta às Aulas, Dia dos Professores, Dia do Livro, Ciência, Mulheres, Consciência Negra, Meio Ambiente, Músico, Boas-Festas e Ano-Novo.
 
 ### 5. 🖥️ Simulador de Interface (UI Mockup Tester):
 - No modal de visualização em tela cheia da galeria de fundos, ative o botão **"Simular Interface UI"** para projetar um card com títulos, textos e botões reais sobre o fundo selecionado, avaliando contraste e legibilidade.
@@ -113,7 +113,7 @@ fundos/
 ├── inclusao_comunidade/# Diversidade, inclusão, colaboração e ações comunitárias
 ├── sustentabilidade/  # Energias limpas, conservação ambiental, cidades verdes e ODS
 ├── editorial_livros/  # Livros, escrita, leitura, acervos e capas editoriais
-└── datas_campanhas/   # Banners vetoriais temáticos para datas comemorativas e campanhas
+└── datas_campanhas/   # Fotografias temáticas para datas comemorativas e campanhas institucionais
 ```
 
 ---
