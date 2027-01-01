@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="bgC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#160a14"/><stop offset="52%" stop-color="#241224"/><stop offset="100%" stop-color="#121024"/>
+    </linearGradient>
+    <radialGradient id="glC" cx="74%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.34"/><stop offset="55%" stop-color="#fbbf24" stop-opacity="0.11"/><stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blC" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bgC)"/>
+  <rect width="1920" height="1080" fill="url(#glC)"/>
+  <!-- Clean Institutional Framing (Left 55% kept clear for titles/text/logos) -->
+  <rect x="56" y="56" width="1808" height="968" rx="18" fill="none" stroke="#fb7185" stroke-opacity="0.22" stroke-width="2"/>
+  <g transform="translate(1410, 540)">
+    <circle cx="0" cy="0" r="270" fill="#f43f5e" opacity="0.13" filter="url(#blC)"/>
+    <!-- Layered Floating Book Pages fanning gracefully -->
+    <rect x="-150" y="-175" width="260" height="340" rx="14" transform="rotate(-14)" fill="#1e1b2e" stroke="#fda4af" stroke-opacity="0.5" stroke-width="3"/>
+    <rect x="-130" y="-175" width="260" height="340" rx="14" transform="rotate(-5)" fill="#2a1f36" stroke="#fde68a" stroke-opacity="0.65" stroke-width="3"/>
+    <rect x="-110" y="-175" width="260" height="340" rx="14" transform="rotate(5)" fill="#171324" stroke="#fbbf24" stroke-width="4"/>
+    <line x1="-55" y1="-85" x2="105" y2="-70" stroke="#fde68a" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-55" y1="-40" x2="85" y2="-28" stroke="#fda4af" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-55" y1="5" x2="95" y2="18" stroke="#fde68a" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="bgC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12091c"/><stop offset="52%" stop-color="#1e1130"/><stop offset="100%" stop-color="#1f1208"/>
+    </linearGradient>
+    <radialGradient id="glC" cx="74%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.34"/><stop offset="55%" stop-color="#c084fc" stop-opacity="0.11"/><stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blC" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bgC)"/>
+  <rect width="1920" height="1080" fill="url(#glC)"/>
+  <!-- Clean Institutional Framing (Left 55% kept clear for titles/text/logos) -->
+  <rect x="56" y="56" width="1808" height="968" rx="18" fill="none" stroke="#fbbf24" stroke-opacity="0.22" stroke-width="2"/>
+  <path d="M 880 470 C 1140 280, 1520 530, 1960 320" fill="none" stroke="#fde68a" stroke-opacity="0.32" stroke-width="2.5"/>
+  <path d="M 880 502 C 1140 312, 1520 562, 1960 352" fill="none" stroke="#fde68a" stroke-opacity="0.32" stroke-width="2.5"/>
+  <path d="M 880 534 C 1140 344, 1520 594, 1960 384" fill="none" stroke="#fde68a" stroke-opacity="0.32" stroke-width="2.5"/>
+  <path d="M 880 566 C 1140 376, 1520 626, 1960 416" fill="none" stroke="#fde68a" stroke-opacity="0.32" stroke-width="2.5"/>
+  <path d="M 880 598 C 1140 408, 1520 658, 1960 448" fill="none" stroke="#fde68a" stroke-opacity="0.32" stroke-width="2.5"/>
+  <g transform="translate(1410, 540)">
+    <circle cx="0" cy="0" r="240" fill="#fbbf24" opacity="0.14" filter="url(#blC)"/>
+    <circle cx="0" cy="0" r="175" fill="none" stroke="#fbbf24" stroke-width="3" opacity="0.5"/>
+    <ellipse cx="-48" cy="65" rx="34" ry="24" transform="rotate(-22 -48 65)" fill="#fde68a"/>
+    <rect x="-22" y="-120" width="10" height="185" fill="#fde68a"/>
+    <ellipse cx="68" cy="30" rx="34" ry="24" transform="rotate(-22 68 30)" fill="#fbbf24"/>
+    <rect x="94" y="-155" width="10" height="185" fill="#fbbf24"/>
+    <polygon points="-22,-120 104,-155 104,-125 -22,-90" fill="#fef08a"/>
+  </g>
+</svg>

@@ -1,7 +1,7 @@
 # Gl Cores Fontes e Fundos - Fundos, Paletas, Tipografia & Layouts Web
 
 Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essencial para criação de interfaces, apresentações e *vibe coding***:
-1. **🖼️ Galeria de Fundos Visuais em Alta Resolução** (`index.html` — 1.170 fundos em 17 categorias: JPG, PNG e SVG)
+1. **🖼️ Galeria de Fundos Visuais em Alta Resolução** (`index.html` — 1.250 fundos em 25 categorias: JPG, PNG e SVG)
 2. **🎨 Gerador de Paletas de Cores** (`paletas.html` — 52 paletas selecionadas com cópia em 1 clique)
 3. **🔤 Catálogo de Tipografia & Pares do Google Fonts** (`fontes.html` — 40 pares com demonstrações visuais reais de títulos, subtítulos e textos)
 4. **📐 Catálogo de Layouts Web Completos** (`layouts.html` — 14 estruturas completas com mini-preview vivo, simulador interativo, prompt IA e Construtor Combinado)
@@ -42,7 +42,7 @@ Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essenci
 - Cópia instantânea dos códigos hexadecimais com 1 clique (com suporte para `navigator.clipboard` e *fallback*).
 - Navegação integrada e fluida com a galeria de fundos.
 
-### 4. 🖼️ Catálogo Multicategorias de Fundos (`index.html` — 1.170 Fundos em Alta Resolução em 17 Categorias: 647 PNGs, 294 SVGs e 229 JPGs):
+### 4. 🖼️ Catálogo Multicategorias de Fundos (`index.html` — 1.250 Fundos em Alta Resolução em 25 Categorias: 647 PNGs, 316 SVGs e 287 JPGs):
 - 🎨 **Abstrato (136 fundos):** Prismas de refração, cristais de bismuto, opala de fogo, malaquita, geodos de ametista, bolhas de sabão, ferrofluidos, veios de mármore dourado, esculturas de vidro soprado, tinta em água, padrões de gelo e resina, além de malhas e vetores 3D.
 - 🏛️ **Arquitetura & Interiores (50 fundos):** Museus minimalistas e curvas do Guggenheim, fachadas brutalistas de concreto, galerias de arte iluminadas, bibliotecas modernas em madeira, catedrais góticas com vitrais, lofts industriais, pavilhões japoneses, escadarias helicoidais e pontes estaiadas.
 - 🌌 **Espaço & Astronomia (50 fundos):** Nebulosa de Órion, Pilares da Criação, Nebulosa Cabeça de Cavalo, Galáxias de Andrômeda e Sombrero, Via Láctea no deserto, anéis de Saturno, crateras da Lua, Estação Espacial Internacional, eclipses solares, Marte e lançamentos de foguetes.
@@ -60,6 +60,14 @@ Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essenci
 - 💻 **Digitais & Vetores (58 fundos):** Instalações de LED imersivas, projeção mapeada, arte generativa fractal, esculturas neon, pixel art 16-bit, mascotes esportivos, papercraft geométrico, stickers kawaii, espaços de trabalho, sumi-e oriental, vitrais e vetores synthwave/glassmorphism.
 - 🌐 **Modelos 3D & Esculturas (50 fundos):** Impressão 3D em resina, maquetes arquitetônicas, esculturas em bronze, esculturas cinéticas, dioramas em miniatura, cerâmica raku, cristais lapidados, kirigami, quartos isométricos 3D, esculturas em mármore, entalhes em madeira e origamis.
 - ✨ **Alta Performance (50 fundos):** Superesportivos aerodinâmicos, mecanismos de relógios turbilhão, trama de fibra de carbono, jatos supersônicos, turbinas de titânio, macro de olho humano, estética retro anos 80 synthwave, câmeras vintage, graffiti urbano e realismo fantástico.
+- 🤖 **IA & Sociedade Digital (10 fundos):** Inteligência artificial na educação, programação, robótica, análise de dados, cidadania digital, redes neurais, convergência humano-máquina e engenharia de prompts.
+- 💻 **EaD & Metodologias (10 fundos):** Educação a distância, ensino híbrido, aprendizagem baseada em projetos, metodologias ativas, espaços maker, design instrucional, trilhas e mapas conceituais.
+- 🏛️ **Universidade & Eventos (10 fundos):** Campi universitários, congressos, palestras, formaturas, mesas-redondas, bibliotecas, laboratórios, docência e convivência estudantil.
+- 🎙️ **Comunicação & Mídias (10 fundos):** Estúdios de podcast, produção de videoaulas, edição audiovisual, jornalismo, rádio, design gráfico, mídias sociais, ondas sonoras e narrativas transmídia.
+- 🤝 **Inclusão & Pessoas (10 fundos):** Colaboração, diversidade humana, oficinas comunitárias, educação infantil, diálogo intergeracional, voluntariado, cultura popular e mentoria.
+- 🌱 **Sustentabilidade & ODS (10 fundos):** Biodiversidade, energia solar fotovoltaica, conservação ambiental, cidades verdes, mobilidade sustentável, florestas, águas limpas, agricultura orgânica e ODS.
+- 📚 **Livros & Editorial (10 fundos):** Livros abertos, pilhas editoriais, escrita autoral, publicações, acervos, livrarias, clubes de leitura, leitura digital e capas minimalistas com espaço para texto.
+- 🎉 **Datas & Institucional (10 fundos):** Banners vetoriais limpos prontos para texto: Volta às Aulas, Dia dos Professores, Dia do Livro, Ciência, Mulheres, Consciência Negra, Meio Ambiente, Músico, Boas-Festas e Ano-Novo.
 
 ### 5. 🖥️ Simulador de Interface (UI Mockup Tester):
 - No modal de visualização em tela cheia da galeria de fundos, ative o botão **"Simular Interface UI"** para projetar um card com títulos, textos e botões reais sobre o fundo selecionado, avaliando contraste e legibilidade.
@@ -73,7 +81,7 @@ Aplicação web moderna, responsiva e dinâmica composta pelo **quarteto essenci
 
 ```text
 fundos/
-├── index.html         # Galeria de 1.170 Fundos Visuais (HTML5, CSS3 Glassmorphism, JS)
+├── index.html         # Galeria de 1.250 Fundos Visuais (HTML5, CSS3 Glassmorphism, JS)
 ├── paletas.html       # Gerador de 52 Paletas de Cores (TailwindCSS, JS)
 ├── fontes.html        # Catálogo de 40 Pares Tipográficos Google Fonts (TailwindCSS, JS)
 ├── layouts.html       # Catálogo de 14 Layouts Web Completos + Construtor Combinado
@@ -97,7 +105,15 @@ fundos/
 ├── estilos_artisticos/# Pinturas a óleo, aquarela, ukiyo-e, pop art, arte medieval
 ├── estilos_digitais/  # Pixel art, stickers, mascotes, papercraft e vetores
 ├── modelos_3d/        # Quartos isométricos, origami, esculturas em mármore, lego
-└── alta_performance/  # Fotorrealismo, retro 80s, fotos de produto e graffiti
+├── alta_performance/  # Fotorrealismo, retro 80s, fotos de produto e graffiti
+├── ia_educacao/       # IA na educação, sociedade digital, redes neurais e prompts
+├── ead_metodologias/  # EaD, ensino híbrido, metodologias ativas e espaços maker
+├── vida_academica/    # Campi universitários, congressos, palestras e formaturas
+├── comunicacao_midias/# Podcasts, videoaulas, jornalismo, rádio e audiovisual
+├── inclusao_comunidade/# Diversidade, inclusão, colaboração e ações comunitárias
+├── sustentabilidade/  # Energias limpas, conservação ambiental, cidades verdes e ODS
+├── editorial_livros/  # Livros, escrita, leitura, acervos e capas editoriais
+└── datas_campanhas/   # Banners vetoriais temáticos para datas comemorativas e campanhas
 ```
 
 ---
